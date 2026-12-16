@@ -4,8 +4,6 @@ An MCP server that lets an AI agent read business data freely, but makes it show
 
 I build AI agents that work on live business data. The hard part isn't giving an agent a tool. It's making sure a confused agent can't do real damage with it. This is a small, complete example of how I handle that, using a made-up shop.
 
-[![CI](https://github.com/jmh3434/guarded-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/jmh3434/guarded-mcp/actions/workflows/ci.yml)
-
 ## How an order works
 
 ```mermaid
